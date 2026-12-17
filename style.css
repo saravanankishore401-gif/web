@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d24;
+    color: white;
+}
+
+header {
+    background: #06143d;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #00d4ff;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #030c29;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    color: #00d4ff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.btn {
+    background: #00d4ff;
+    color: #06143d;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+section {
+    margin: 25px;
+    padding: 35px;
+    background: #151d3b;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #00d4ff;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.detection-box {
+    background: #202b50;
+    text-align: center;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.meter {
+    width: 180px;
+    height: 180px;
+    border: 8px solid #00d4ff;
+    border-radius: 50%;
+    margin: 25px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.meter h1 {
+    color: #00d4ff;
+    font-size: 30px;
+}
+
+#status {
+    color: #00ff99;
+    font-size: 22px;
+    margin: 20px;
+}
+
+button {
+    background: #00d4ff;
+    color: #06143d;
+    border: none;
+    padding: 13px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #00d4ff;
+}
+
+th {
+    background: #06143d;
+}
+
+footer {
+    background: #030c29;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+@media(max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+}
